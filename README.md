@@ -1,6 +1,6 @@
-# LightningReview-ReviewFile
+# cuddlpalm
 
-![Build](https://img.shields.io/github/workflow/status/denso-create/LightningReview-ReviewFile/Build) [![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=denso-create_LightningReview-ReviewFile&metric=alert_status)](https://sonarcloud.io/dashboard?id=denso-create_LightningReview-ReviewFile)
+![Build](https://img.shields.io/github/workflow/status/denso-create/cuddlpalm/Build) [![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=denso-create_cuddlpalm&metric=alert_status)](https://sonarcloud.io/dashboard?id=denso-create_cuddlpalm)
 
 デンソークリエイトのレビュー支援ツール Lightning Review（https://www.lightning-review.com/) のレビューファイルに関するライブラリとツールです。Lightning Reviewアプリケーション不要でLightning Reviewのレビューファイルの高速なデータ読み込みが可能です。また、.NET Standard/.NET Coreで開発をしているのでWindows/Linux/Macで動作可能です。
 
@@ -302,8 +302,8 @@ exporter.Export(folderPath, jsonFilePath);
 
 ### 出力フィールドの説明
 フィールド情報の詳細は下記クラスに記載してあります。
-- レビューのフィールド情報について: [Review.cs](https://github.com/denso-create/LightningReview-ReviewFile/blob/main/src/ReviewFileToJsonService/Models/Review.cs)
-- 指摘のフィールド情報について: [Issue.cs](https://github.com/denso-create/LightningReview-ReviewFile/blob/main/src/ReviewFileToJsonService/Models/Issue.cs)
+- レビューのフィールド情報について: [Review.cs](https://github.com/denso-create/cuddlpalm/blob/main/src/ReviewFileToJsonService/Models/Review.cs)
+- 指摘のフィールド情報について: [Issue.cs](https://github.com/denso-create/cuddlpalm/blob/main/src/ReviewFileToJsonService/Models/Issue.cs)
 
 ### フレームワーク
 - .Net Core 3.1
