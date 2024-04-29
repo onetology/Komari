@@ -6,7 +6,7 @@ using System.Xml.Serialization;
 namespace LightningReview.RevxFile.Models
 {
     [XmlRoot]
-    public class Issue
+    public class Issue : EntityBase
     {
         [XmlElement]
         public string Description { get; set; }
