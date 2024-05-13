@@ -2,11 +2,12 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Threading.Tasks;
 
 namespace LightningReview.RevxFile
 {
     interface IRevxReader
     {
-        Review Load(string filepath);
+        Review Read(string filepath);
     }
 }
