@@ -71,7 +71,5 @@ namespace LightningReview.RevxFile.Models
         [XmlElement]
         public string CustomText10 { get; set; }
 
-
-
     }
 }
