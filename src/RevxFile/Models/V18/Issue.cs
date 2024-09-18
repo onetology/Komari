@@ -35,11 +35,8 @@ namespace LightningReview.RevxFile.Models.V18
         [XmlElement]
         public string IsSendingBack { get; set; }
 
-        [XmlElement("NeedToFix")]
-        public string NeedToFixString { get; set; }
-
         [XmlElement]
-        public bool? NeedToFix => string.IsNullOrEmpty(NeedToFixString) && NeedToFixString == "はい";
+        public string NeedToFix { get; set; }
 
         [XmlElement]
         public string HasBeenSentBack { get; set; }
